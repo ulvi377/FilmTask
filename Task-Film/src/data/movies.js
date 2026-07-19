@@ -1,0 +1,58 @@
+const movies = [
+  {
+    id: 1,
+    title: "Interstellar",
+    genre: "Science Fiction",
+    duration: 169,
+    price: 12,
+    ageLimit: 12,
+    image: "🚀",
+  },
+  {
+    id: 2,
+    title: "Batman",
+    genre: "Action",
+    duration: 152,
+    price: 10,
+    ageLimit: 16,
+    image: "🦇",
+  },
+  {
+    id: 3,
+    title: "Avatar",
+    genre: "Fantasy",
+    duration: 192,
+    price: 14,
+    ageLimit: 12,
+    image: "🌊",
+  },
+  {
+    id: 4,
+    title: "Joker",
+    genre: "Drama",
+    duration: 122,
+    price: 9,
+    ageLimit: 18,
+    image: "🤡",
+  },
+  {
+    id: 5,
+    title: "Spider-Man",
+    genre: "Action",
+    duration: 148,
+    price: 11,
+    ageLimit: 12,
+    image: "🕷️",
+  },
+  {
+    id: 6,
+    title: "Avengers Endgame",
+    genre: "Action",
+    duration: 181,
+    price: 15,
+    ageLimit: 12,
+    image: "🛡️",
+  },
+];
+
+export default movies;
